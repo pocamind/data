@@ -1,16 +1,16 @@
 {
+  "voi": false,
+  "desc": "[Fists] Moving while blocking with a shield no longer slows you down.",
+  "icon": "shield",
   "name": "Captain Etrea",
-  "category": "Navaen Nomad",
-  "rarity": "Common",
   "reqs": "30s STR, 20s FTD",
+  "rarity": "Common",
   "prereqs": [
     "talent:moving_fortress"
   ],
-  "count_towards_talent_total": true,
-  "icon": "shield",
-  "roll2able": true,
   "vaulted": false,
-  "voi": false,
-  "desc": "Fists Moving while blocking with a shield no longer slows you down.",
-  "voi_only": false
+  "category": "Navaen Nomad",
+  "voi_only": false,
+  "roll2able": true,
+  "count_towards_talent_total": true
 }
