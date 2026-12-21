@@ -1,31 +1,29 @@
 {
+  "voi": false,
+  "desc": "Knock your enemy skyward with a kick of crystal.",
   "name": "Crystal Knee",
-  "attributes": [
-    "Frostdraw"
-  ],
-  "category": "Combat",
+  "reqs": "30r ICE",
   "type": "Normal",
   "stars": 2,
-  "vaulted": false,
-  "reqs": "30r ICE",
-  "ether_cost": 60,
-  "prereqs": [
-    "talent:glass_path_crystallization"
+  "sparks": [
+    "Spring Spark"
   ],
+  "prereqs": [],
   "scaling": {
     "Frostdraw": 2.75
   },
+  "vaulted": false,
+  "category": "Combat",
+  "voi_only": false,
   "modifiers": [
     "Cloudstone",
     "Stratus Stone",
     "Aeon Logstone",
     "Eternal Logstone"
   ],
-  "sparks": [
-    "Spring Spark"
+  "attributes": [
+    "Frostdraw"
   ],
-  "miscellaneous": "Deals reduced damage if you do not have Glass Path: Crystallization.",
-  "voi": false,
-  "desc": "Knock your enemy skyward with a kick of crystal.",
-  "voi_only": false
+  "ether_cost": 60,
+  "miscellaneous": "Requires Glass Path: Crystallization to obtain. Deals reduced damage if you do not have Glass Path: Crystallization."
 }
