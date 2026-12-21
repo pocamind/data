@@ -1,0 +1,28 @@
+{
+  "desc": "A mysterious artifact indeed.",
+  "mats": {
+    "Cloth": 5,
+    "Fiber": 5,
+    "Spider": 3,
+    "Wayward Gem": 1,
+    "Dark Feather": 5,
+    "Grim Enchant Stone": 1
+  },
+  "name": "Familiar Arachnid's Cloak",
+  "reqs": "()",
+  "notes": 5000,
+  "prereqs": [],
+  "talents": [],
+  "category": "Unique",
+  "variants": [],
+  "voi_only": false,
+  "durability": 3500,
+  "resistances": {
+    "Shadow Resistance": 10,
+    "Physical Resistance": 20,
+    "Elemental Resistance": 15
+  },
+  "extra_percents": {
+    "Ether Regen": 40
+  }
+}
