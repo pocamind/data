@@ -1,17 +1,15 @@
 {
-  "name": "Cornered Fool",
-  "category": "Empath",
-  "rarity": "Common",
-  "reqs": "85s CHA",
-  "prereqs": [
-    "mantra:taunt"
-  ],
-  "additional_info": "Despite what the description states, this applies Taunt for 6 seconds. Every point of Charisma below 85 will reduce the duration of this Taunt by 0.035 seconds, capping at a minimum of 5.12 seconds with 60 Charisma. The Taunt damage buff is also applied to the attack that guard broke. 15 second cooldown.",
-  "count_towards_talent_total": true,
-  "icon": "claw",
-  "roll2able": true,
-  "vaulted": false,
   "voi": false,
   "desc": "Blockbreaking a Charmed opponent procs Taunted for 5s, making them take and deal more damage. [15s CD]",
-  "voi_only": false
+  "icon": "claw",
+  "name": "Cornered Fool",
+  "reqs": "85s CHA",
+  "rarity": "Common",
+  "prereqs": [],
+  "vaulted": false,
+  "category": "Empath",
+  "voi_only": false,
+  "roll2able": true,
+  "additional_info": "Requires Taunt to roll, Taunt can be removed afterwards.\nDespite what the description states, this applies Taunt for 6 seconds. Every point of Charisma below 85 will reduce the duration of this Taunt by 0.035 seconds, capping at a minimum of 5.12 seconds with 60 Charisma. The Taunt damage buff is also applied to the attack that guard broke. 15 second cooldown.",
+  "count_towards_talent_total": true
 }
