@@ -1,0 +1,24 @@
+{
+  "voi": false,
+  "desc": "Dodge early in a mantra cast to cancel it into a quick dash, spending 1 Snowflake. Dashing through an enemy briefly Suffocates them.",
+  "icon": "frostdraw",
+  "name": "Entrechat",
+  "reqs": "40s ICE, 60s WND",
+  "stats": {},
+  "rarity": "Common",
+  "effects": {},
+  "prereqs": [
+    "talent:blizzard_path_snowdrifter"
+  ],
+  "vaulted": false,
+  "category": "Snowdrifter",
+  "implicit": false,
+  "voi_only": false,
+  "exclusive": [],
+  "roll2able": true,
+  "internal_note": "",
+  "additional_info": "At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.",
+  "immediate_grants": [],
+  "multiplicative_percents": {},
+  "count_towards_talent_total": true
+}

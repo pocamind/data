@@ -1,0 +1,24 @@
+{
+  "voi": false,
+  "desc": "Haunted Gale procs grant 2 Snowflakes.",
+  "icon": "frostdraw",
+  "name": "Phantasmic Duet",
+  "reqs": "50s ICE, 50s WND",
+  "stats": {},
+  "rarity": "Common",
+  "effects": {},
+  "prereqs": [
+    "talent:blizzard_path_snowdrifter"
+  ],
+  "vaulted": false,
+  "category": "Snowdrifter",
+  "implicit": false,
+  "voi_only": false,
+  "exclusive": [],
+  "roll2able": true,
+  "internal_note": "",
+  "additional_info": "Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the Haunted status is gained.",
+  "immediate_grants": [],
+  "multiplicative_percents": {},
+  "count_towards_talent_total": true
+}

@@ -1,0 +1,24 @@
+{
+  "voi": false,
+  "desc": "Ice mantras leave enemies Winded.",
+  "icon": "frostdraw",
+  "name": "Biting Crosswind",
+  "reqs": "45s ICE, 45s WND",
+  "stats": {},
+  "rarity": "Common",
+  "effects": {},
+  "prereqs": [
+    "talent:blizzard_path_snowdrifter"
+  ],
+  "vaulted": false,
+  "category": "Snowdrifter",
+  "implicit": false,
+  "voi_only": false,
+  "exclusive": [],
+  "roll2able": true,
+  "internal_note": "",
+  "additional_info": "",
+  "immediate_grants": [],
+  "multiplicative_percents": {},
+  "count_towards_talent_total": true
+}

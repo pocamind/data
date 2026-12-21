@@ -1,0 +1,24 @@
+{
+  "voi": false,
+  "desc": "The Chill you inflict lasts at least 3 seconds.",
+  "icon": "frostdraw",
+  "name": "Fermata",
+  "reqs": "60s ICE, 40s WND",
+  "stats": {},
+  "rarity": "Common",
+  "effects": {},
+  "prereqs": [
+    "talent:blizzard_path_snowdrifter"
+  ],
+  "vaulted": false,
+  "category": "Snowdrifter",
+  "implicit": false,
+  "voi_only": false,
+  "exclusive": [],
+  "roll2able": true,
+  "internal_note": "",
+  "additional_info": "Massively increases the Chill duration of some Mantras, as well as mitigating the downside of Unyielding Frost.",
+  "immediate_grants": [],
+  "multiplicative_percents": {},
+  "count_towards_talent_total": true
+}
