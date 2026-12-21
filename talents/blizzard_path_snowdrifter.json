@@ -1,0 +1,22 @@
+{
+  "voi": false,
+  "desc": "Landing a Gale mantra on a Chilled enemy or dodging an attack grants a Snowflake (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.",
+  "icon": "frostdraw",
+  "name": "Blizzard Path: Snowdrifter",
+  "reqs": "40s ICE, 40s WND",
+  "stats": {},
+  "rarity": "Common",
+  "effects": {},
+  "prereqs": [],
+  "vaulted": false,
+  "category": "Snowdrifter",
+  "implicit": false,
+  "voi_only": false,
+  "exclusive": [],
+  "roll2able": false,
+  "internal_note": "",
+  "additional_info": "Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons. Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.",
+  "immediate_grants": [],
+  "multiplicative_percents": {},
+  "count_towards_talent_total": true
+}
