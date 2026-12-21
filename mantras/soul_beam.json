@@ -1,27 +1,27 @@
 {
+  "voi": false,
+  "desc": "Harness your Chorus of Wisps to unleash a devastating blast.",
   "name": "Soul Beam",
-  "attributes": [
-    "Oath: Oathless"
-  ],
-  "category": "Combat",
-  "type": "Oath",
-  "stars": 0,
-  "vaulted": false,
   "reqs": "()",
-  "ether_cost": 150,
+  "type": "Normal",
+  "stars": 0,
   "prereqs": [
     "talent:chorus_of_souls",
     "talent:oath_oathless"
   ],
+  "vaulted": false,
+  "category": "Combat",
+  "voi_only": false,
   "modifiers": [
     "Glass Stone",
     "Magnifying Stone"
   ],
+  "attributes": [
+    "Oath: Oathless"
+  ],
+  "ether_cost": 150,
+  "miscellaneous": "You cannot use this Mantra if Chorus of Souls is not active.",
   "related_talents": [
     "Chorus of Souls"
-  ],
-  "miscellaneous": "You cannot use this Mantra if Chorus of Souls is not active.",
-  "voi": false,
-  "desc": "Harness your Chorus of Wisps to unleash a devastating blast.",
-  "voi_only": false
+  ]
 }
