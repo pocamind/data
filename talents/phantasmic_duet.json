@@ -8,7 +8,8 @@
   "rarity": "Common",
   "effects": {},
   "prereqs": [
-    "talent:blizzard_path_snowdrifter"
+    "talent:blizzard_path_snowdrifter",
+    "talent:freezing_wight"
   ],
   "vaulted": false,
   "category": "Snowdrifter",
