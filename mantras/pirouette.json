@@ -1,0 +1,28 @@
+{
+  "voi": false,
+  "desc": "Glide forward on a trail of ice, chilling the enemy you strike. Requires Blizzard Path: Snowdrifter to obtain.",
+  "icon": "frostdraw",
+  "name": "Pirouette",
+  "reqs": "40r ICE, 40r WND",
+  "type": "Normal",
+  "wiki": "",
+  "stars": 0,
+  "stats": {},
+  "sparks": [],
+  "prereqs": [],
+  "scaling": {},
+  "vaulted": false,
+  "category": "Mobility",
+  "voi_only": false,
+  "modifiers": [],
+  "attributes": [
+    "Frostdraw",
+    "Galebreathe"
+  ],
+  "ether_cost": 60,
+  "internal_note": "",
+  "miscellaneous": "Has an upgraded variant at 3 snowflakes that applies Bottom Freeze.",
+  "related_talents": [],
+  "shared_cooldowns": [],
+  "flat_level_5_cost": 0
+}
