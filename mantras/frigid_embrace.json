@@ -1,6 +1,6 @@
 {
   "voi": false,
-  "desc": "Drag a distant enemy into your grasp, then strike them.",
+  "desc": "Drag a distant enemy into your grasp, then strike them. Requires Blizzard Path: Snowdrifter to obtain.",
   "icon": "frostdraw",
   "name": "Frigid Embrace",
   "reqs": "40r ICE, 40r WND",
@@ -21,7 +21,7 @@
   ],
   "ether_cost": 75,
   "internal_note": "",
-  "miscellaneous": "Has an upgraded variant at 3 snowflakes that applies a weak freeze. Requires Blizzard Path: Snowdrifter to obtain.",
+  "miscellaneous": "Has an upgraded variant at 3 snowflakes that applies a weak freeze.",
   "related_talents": [
     "Blizzard Path: Snowdrifter"
   ],
