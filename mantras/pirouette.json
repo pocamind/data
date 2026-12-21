@@ -22,7 +22,9 @@
   "ether_cost": 60,
   "internal_note": "",
   "miscellaneous": "Has an upgraded variant at 3 snowflakes that applies Bottom Freeze.",
-  "related_talents": [],
+  "related_talents": [
+    "Blizzard Path: Snowdrifter"
+  ],
   "shared_cooldowns": [],
   "flat_level_5_cost": 0
 }
