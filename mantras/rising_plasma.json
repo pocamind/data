@@ -2,10 +2,12 @@
   "voi": false,
   "desc": "Harvest the composite plasma in your opponent's blood and summon a greataxe to slash upwards with.",
   "name": "Rising Plasma",
-  "reqs": "()",
+  "reqs": "50r BLD, 50r MTL",
   "type": "Normal",
   "stars": 0,
-  "prereqs": [],
+  "prereqs": [
+    "talent:composite_path_alloyblood"
+  ],
   "vaulted": false,
   "category": "Combat",
   "voi_only": false,
@@ -14,7 +16,6 @@
     "Ironsing"
   ],
   "ether_cost": 20,
-  "miscellaneous": "Requires Composite Path: Alloyblood to obtain.",
   "related_talents": [
     "Hypoferritinemia",
     "Plasma Signal",
