@@ -1,6 +1,6 @@
 {
   "voi": false,
-  "desc": "Lunge and grab your foe. Their Black Blood is ignited if they have it, and inflicted if they don't.",
+  "desc": "Lunge and grab your foe. Their Black Blood is ignited if they have it, and inflicted if they don't. Requires Exotherm Path: Sanguine Blaze to obtain.",
   "name": "Cauterize",
   "reqs": "40r FLM, 40r BLD",
   "type": "Normal",
@@ -14,5 +14,5 @@
     "Flamecharm"
   ],
   "ether_cost": 60,
-  "miscellaneous": "Requires Exotherm Path: Sanguine Blaze to obtain."
+  "miscellaneous": ""
 }

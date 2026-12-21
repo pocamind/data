@@ -1,6 +1,6 @@
 {
   "voi": false,
-  "desc": "Send out a tide of blood that drags foes along with it, then bursts into fire and ignites their Black Blood.",
+  "desc": "Send out a tide of blood that drags foes along with it, then bursts into fire and ignites their Black Blood. Requires Exotherm Path: Sanguine Blaze to obtain.",
   "name": "Combustion Tide",
   "reqs": "40r FLM, 40r BLD",
   "type": "Normal",
@@ -14,5 +14,5 @@
     "Flamecharm"
   ],
   "ether_cost": 60,
-  "miscellaneous": "Requires Exotherm Path: Sanguine Blaze to obtain."
+  "miscellaneous": ""
 }

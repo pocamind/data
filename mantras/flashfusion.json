@@ -1,6 +1,6 @@
 {
   "voi": false,
-  "desc": "Apply blood then quickly ignite it.",
+  "desc": "Apply blood then quickly ignite it. Requires Exotherm Path: Sanguine Blaze to obtain.",
   "name": "Flashfusion",
   "reqs": "40r FLM, 40r BLD",
   "type": "Normal",
@@ -15,5 +15,5 @@
   ],
   "ether_cost": 60,
   "internal_note": "PLACEHOLDERS/UNKNOWN: name",
-  "miscellaneous": "Requires Exotherm Path: Sanguine Blaze to obtain."
+  "miscellaneous": ""
 }
