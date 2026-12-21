@@ -12,7 +12,8 @@
     "Light Weapon": 8
   },
   "talents": [
-    "Slider Style"
+    "Slider Style",
+    "Konga's Frenzy"
   ],
   "voi_only": false,
   "range_type": "Sweep",
