@@ -1,6 +1,6 @@
 {
   "voi": false,
-  "desc": "Impale your foes with a brutal ice barrage. Does +50% damage if enemy is airborne, or after a Crystal Knee.",
+  "desc": "Impale your foes with a brutal ice barrage. Does +50% damage if enemy is airborne, or after a Crystal Knee. Requires Glass Path: Crystallization to obtain.",
   "name": "Crystal Impale",
   "reqs": "30r ICE",
   "type": "Normal",
