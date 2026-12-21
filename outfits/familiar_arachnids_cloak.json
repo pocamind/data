@@ -12,7 +12,9 @@
   "reqs": "()",
   "notes": 5000,
   "prereqs": [],
-  "talents": [],
+  "talents": [
+    "Arachnid Surge"
+  ],
   "category": "Unique",
   "variants": [],
   "voi_only": false,
