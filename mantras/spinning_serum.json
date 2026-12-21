@@ -1,22 +1,21 @@
 {
+  "voi": false,
+  "desc": "Harvest the composite plasma in your opponent's blood and summon a spear to spin with.",
   "name": "Spinning Serum",
+  "reqs": "()",
+  "type": "Normal",
+  "stars": 0,
+  "prereqs": [],
+  "vaulted": false,
+  "category": "Combat",
+  "voi_only": false,
   "attributes": [
     "Bloodrend",
     "Ironsing"
   ],
-  "category": "Combat",
-  "type": "Normal",
-  "stars": 0,
-  "vaulted": false,
-  "reqs": "()",
   "ether_cost": 20,
-  "prereqs": [
-    "talent:composite_path_alloyblood"
-  ],
-  "voi": false,
-  "desc": "Harvest the composite plasma in your opponent's blood and summon a spear to spin with.",
+  "miscellaneous": "Requires Composite Path: Alloyblood to obtain.",
   "related_talents": [
     "Ultrafiltration"
-  ],
-  "voi_only": false
+  ]
 }
