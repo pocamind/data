@@ -1,13 +1,11 @@
 {
   "voi": false,
-  "desc": "Harvest the composite plasma in your opponent's blood and summon 2 daggers to slash them with.",
+  "desc": "Harvest the composite plasma in your opponent's blood and summon 2 daggers to slash them with. Requires Composite Path: Alloyblood to obtain.",
   "name": "Infused Slash",
   "reqs": "50r BLD, 50r MTL",
   "type": "Normal",
   "stars": 0,
-  "prereqs": [
-    "talent:composite_path_alloyblood"
-  ],
+  "prereqs": [],
   "vaulted": false,
   "category": "Combat",
   "voi_only": false,
