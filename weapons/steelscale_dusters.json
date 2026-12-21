@@ -12,7 +12,9 @@
   "scaling": {
     "Light Weapon": 10
   },
-  "talents": [],
+  "talents": [
+    "Swiftscales"
+  ],
   "voi_only": false,
   "range_type": "Sweep",
   "can_offhand": false,
