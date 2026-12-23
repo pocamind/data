@@ -24,7 +24,9 @@
   "posture_max": 0,
   "swing_speed": 1.12,
   "bleed_damage": 0,
-  "damage_types": [],
+  "damage_types": [
+    "Blunt"
+  ],
   "equip_motifs": false,
   "only_offhand": false,
   "posture_damage": 4.5,
