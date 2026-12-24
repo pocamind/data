@@ -6,12 +6,12 @@
   "prereqs": [
     "talent:agitating_spark"
   ],
-  "additional_info": "Your Agitating Spark cannot spread to you either.",
+  "additional_info": "Your Agitating Spark cannot spread to you either. Also disables Corpse Explosion's halved incineration timer against allies.",
   "count_towards_talent_total": true,
   "icon": "explosion",
   "roll2able": false,
   "vaulted": false,
   "voi": true,
-  "desc": "Your Agitating Spark no longer spreads to your allies.",
+  "desc": "Your Agitating Spark no longer spreads to your allies. All-Consuming Flame no longer applies against allies.",
   "voi_only": false
 }

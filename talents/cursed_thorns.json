@@ -1,0 +1,16 @@
+{
+  "name": "Cursed Thorns",
+  "category": "Equipment",
+  "rarity": "Equipment",
+  "reqs": "()",
+  "prereqs": [
+    "equipment:thorned_blazer"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "shield",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Monsters who hit you take 20% of the damage they deal to you, but you now also take 10% more damage from monsters. Landing Pumpkin Pitch on a player makes them susceptible to this effect for a few seconds.",
+  "voi_only": false
+}

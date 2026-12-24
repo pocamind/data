@@ -1,0 +1,17 @@
+{
+  "name": "Wilting Edge",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:umbrite_witherblade"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "sword",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "The vile nature of your blade causes opponents to decay on successful swings, inflicting Wither.",
+  "voi_only": false,
+  "additional_info": "Deals 50% of your weapon's scaled damage as Wither."
+}

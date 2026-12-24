@@ -1,0 +1,17 @@
+{
+  "name": "Time Dialation",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:vortex_echo"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "fist",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "When using your Critical, lower your cooldowns by 30s. Your Critical inflicts yourself with Wither.",
+  "voi_only": false,
+  "additional_info": "Applies 40 self Wither on usage. Cooldown reduction scales down if weapon requirements are not met."
+}

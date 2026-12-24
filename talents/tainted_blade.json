@@ -1,0 +1,16 @@
+{
+  "name": "Tainted Blade",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:red_death"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "bloodrend",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Critical Attack applies Blood Poison, and Shadowcast inflictions. Executing an enemy with this weapon will remove any trace of them.",
+  "voi_only": false
+}

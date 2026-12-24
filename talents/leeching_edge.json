@@ -1,0 +1,16 @@
+{
+  "name": "Leeching Edge",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:bloodfouler"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "bloodrend",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Basic Attacks siphon blood off your opponents, restoring your own. Your Critical applies Blood Poison on hit.",
+  "voi_only": false
+}

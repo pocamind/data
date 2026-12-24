@@ -12,5 +12,6 @@
   "vaulted": false,
   "voi": true,
   "desc": "Your Critical Attack now siphons a bit of health, healing you 10% of the damage you dealt.",
-  "voi_only": false
+  "voi_only": false,
+  "additional_info": "On Moppet, healing is capped at 10 health per critical attack."
 }

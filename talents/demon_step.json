@@ -6,12 +6,12 @@
   "prereqs": [
     "outfit:familiar_demons_armor"
   ],
-  "additional_info": "On use, lose 50 Ether to travel a short distance forwards in iframes. Additionally, 20% of your current posture will be dealt to you as self-posture damage.",
+  "additional_info": "On use, lose 50 Ether to travel a short distance forwards in iframes. Additionally, 2 + 20% of your current posture will be dealt to you as self-posture damage. 1 second cooldown.",
   "count_towards_talent_total": false,
   "icon": "boots",
   "roll2able": false,
   "vaulted": false,
   "voi": false,
-  "desc": "Activate to gain brief iframes while moving forward. This requires 50 ether to activate and increases your posture by 20% each use.",
+  "desc": "Activate to gain brief iframes while moving forward. This requires 50 ether to activate and increases your posture by 2, then by 20% each use.",
   "voi_only": false
 }

@@ -2,7 +2,7 @@
   "name": "Flintlock",
   "type": "Pistol",
   "rarity": "Uncommon",
-  "damage": 11,
+  "damage": 12,
   "posture_damage": 1,
   "range": 10,
   "reqs": "20r LHT",
@@ -12,7 +12,7 @@
   "range_type": "Sweep",
   "swing_speed": 1.17,
   "scaling": {
-    "Light Weapon": 12
+    "Light Weapon": 9
   },
   "enchantable": true,
   "equip_motifs": true,

@@ -1,6 +1,6 @@
 {
   "name": "Blood Transfusion",
-  "category": "Quark Doctor",
+  "category": "Bloodrender",
   "rarity": "Rare",
   "reqs": "60s BLD",
   "additional_info": "20 second cooldown.",

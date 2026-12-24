@@ -2,7 +2,7 @@
   "name": "Silas's Cenotaph",
   "type": "Greatsword",
   "rarity": "Legendary",
-  "damage": 25,
+  "damage": 24,
   "posture_damage": 12,
   "range": 9.5,
   "reqs": "100r HVY, 50r INT OR 50r WLL OR 50r CHA",
@@ -10,8 +10,8 @@
     "Slash"
   ],
   "range_type": "Sweep",
-  "attack_duration": 1.2,
-  "endlag": 0.2,
+  "attack_duration": 1.1,
+  "endlag": 0.1,
   "swing_speed": 0.66,
   "scaling": {
     "Heavy Weapon": 10,

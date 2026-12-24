@@ -1,0 +1,27 @@
+{
+  "name": "Sparkler Headband",
+  "equippable": true,
+  "type": "Head",
+  "rarity": "Mythical",
+  "set": null,
+  "variants": [],
+  "talents": [],
+  "innates": {
+    "Health": {
+      "value": 12,
+      "percentage": false
+    },
+    "Posture": {
+      "value": 1,
+      "percentage": false
+    }
+  },
+  "pips": {
+    "Legendary": 1
+  },
+  "reqs": "()",
+  "voi": false,
+  "wiki": "Obtained from Kyrsmas Gifts during the Kyrsmas event.",
+  "desc": "Celebrating 5 years of Deepwoken!",
+  "voi_only": false
+}

@@ -20,7 +20,7 @@
   "can_offhand": false,
   "chip_damage": 0,
   "enchantable": true,
-  "penetration": 20,
+  "penetration": 0.2,
   "posture_max": 0,
   "swing_speed": 1.12,
   "bleed_damage": 0,

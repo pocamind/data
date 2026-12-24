@@ -1,0 +1,25 @@
+{
+  "name": "Peppermint Earrings",
+  "equippable": true,
+  "type": "Earrings",
+  "rarity": "Common",
+  "set": null,
+  "variants": [
+    "Peppermint",
+    "Spearmint",
+    "Wintergreen"
+  ],
+  "talents": [],
+  "innates": {
+    "Health": {
+      "value": 2,
+      "percentage": false
+    }
+  },
+  "pips": {},
+  "reqs": "()",
+  "voi": false,
+  "wiki": "Obtained from Kyrsmas Gifts during the Kyrsmas event.",
+  "desc": "A fine pair of earrings in mint condition.",
+  "voi_only": false
+}

@@ -6,7 +6,7 @@
   "prereqs": [
     "talent:surge_path_unstable_capacitor"
   ],
-  "additional_info": "10s cooldown. This Talent is currently bugged and does nothing.",
+  "additional_info": "10s cooldown. Drains 40% Ether and prioritizes the target with the most Ether. Does not drain Ether when the cast will fail.",
   "count_towards_talent_total": true,
   "icon": "thundercall",
   "roll2able": true,

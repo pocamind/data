@@ -1,0 +1,17 @@
+{
+  "name": "Sudaruska's Fury",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:gran_sudaruska"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "frostdraw",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Landing 3 Basic Attacks will rain down Ice Shards, with a 15s CD.",
+  "voi_only": false,
+  "additional_info": "Rains down 12 ice crystals dealing 20 Frostdraw damage each and leaving ice on the floor."
+}

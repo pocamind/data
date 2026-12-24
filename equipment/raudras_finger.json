@@ -1,0 +1,17 @@
+{
+  "name": "Raudra's Finger",
+  "equippable": true,
+  "type": "Rings",
+  "rarity": "Unique",
+  "set": "Raudra",
+  "variants": [],
+  "talents": [
+    "Raudra's Pride"
+  ],
+  "innates": {},
+  "pips": {},
+  "reqs": "165r TTL",
+  "voi": false,
+  "desc": "Much as farm may be cultivated by plough, so too does war till the fields of battle. Within the ground ravaged by the passing of the Legion of the Winged Lion, a seed is planted. Only bloodshed may water it. Only battle may bid Raudra's Vestige to grow.",
+  "voi_only": false
+}

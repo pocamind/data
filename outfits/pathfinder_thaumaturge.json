@@ -5,7 +5,7 @@
     "Iron": 1
   },
   "name": "Pathfinder Thaumaturge",
-  "reqs": "90r TTL, 10r INT",
+  "reqs": "90r TTL, 10r WLL, 10r INT",
   "notes": 30,
   "talents": [
     "Lowstride"
@@ -20,6 +20,6 @@
     "Ether Regen": 0,
     "Extra Stealth": 0
   },
-  "desc": "...",
+  "desc": "A coat worn by pathfinder scholars who study the art of Thaumaturgy, the mastery of ether.",
   "voi_only": false
 }

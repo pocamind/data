@@ -1,0 +1,16 @@
+{
+  "name": "Dragon's Breath",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:rosens_hellflame"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "flamecharm",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Every shot with your Rifle will spew a wave of flames, igniting opponents.",
+  "voi_only": false
+}

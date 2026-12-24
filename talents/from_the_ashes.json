@@ -3,6 +3,9 @@
   "category": "Innate",
   "rarity": "Innate",
   "reqs": "()",
+  "prereqs": [
+    "aspect:heliodar"
+  ],
   "count_towards_talent_total": false,
   "icon": "flamecharm",
   "roll2able": false,

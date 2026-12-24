@@ -11,8 +11,7 @@
     "Bleed"
   ],
   "range_type": "Sweep",
-  "attack_duration": 1,
-  "endlag": 0.1,
+  "attack_duration": 0.9,
   "swing_speed": 0.73,
   "scaling": {
     "Heavy Weapon": 9.5

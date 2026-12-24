@@ -14,7 +14,7 @@
   ],
   "range_type": "Sweep",
   "attack_duration": 1,
-  "endlag": 0.25,
+  "endlag": 0.1,
   "swing_speed": 0.84,
   "scaling": {
     "Heavy Weapon": 12

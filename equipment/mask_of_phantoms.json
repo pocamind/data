@@ -3,7 +3,7 @@
   "equippable": true,
   "type": "Face",
   "rarity": "Hallowtide",
-  "set": null,
+  "set": "Phantom",
   "variants": [
     "Right",
     "Left",
@@ -19,6 +19,5 @@
   "voi": false,
   "wiki": "Only obtainable through Goodie Bags.",
   "desc": "Masquerade! Paper faces on parade!",
-  "voi_only": false,
-  "internal_note": "PLACEHOLDERS/UNKNOWN: innates pips reqs"
+  "voi_only": false
 }

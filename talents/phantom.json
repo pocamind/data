@@ -12,6 +12,6 @@
   "roll2able": false,
   "vaulted": false,
   "voi": false,
-  "desc": "After landing your critical, for the next 6 seconds, your next basic attack bypasses block, whilst also granting 0.02 additional swingspeed for the duration. [45 second CD]",
+  "desc": "After landing your critical, for the next 6 seconds your next basic attack bypasses block, whilst also granting 0.03 additional swingspeed for its duration. [45 second CD]",
   "voi_only": false
 }

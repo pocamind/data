@@ -15,7 +15,6 @@
   ],
   "range_type": "Sweep",
   "attack_duration": 0.9,
-  "endlag": 0.1,
   "swing_speed": 0.83,
   "scaling": {
     "Heavy Weapon": 7,
@@ -23,5 +22,8 @@
   },
   "chip_damage": 0.1,
   "penetration": 0.15,
-  "voi_only": false
+  "voi_only": false,
+  "talents": [
+    "Uproaring Chant"
+  ]
 }

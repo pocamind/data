@@ -12,7 +12,8 @@
   "desc": "Your ice abilities no longer grant a slow effect or the ability to freeze and instead cause ice crystals to grow on your opponent.",
   "exclusive": [
     "Unyielding Frost",
-    "Flashboil"
+    "Flashboil",
+    "Blizzard Path: Snowdrifter"
   ],
   "voi_only": false
 }

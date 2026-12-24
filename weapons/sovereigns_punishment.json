@@ -10,8 +10,8 @@
     "Blunt"
   ],
   "range_type": "Sweep",
-  "attack_duration": 1.1,
-  "endlag": 0.15,
+  "attack_duration": 1.0,
+  "endlag": 0.05,
   "swing_speed": 0.73,
   "scaling": {
     "Heavy Weapon": 9

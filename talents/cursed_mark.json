@@ -1,0 +1,17 @@
+{
+  "name": "Cursed Mark",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:eye_of_malice"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "sword",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Landing a Basic Attack on your opponent marks them, allowing you to see them through walls for 30s.",
+  "voi_only": false,
+  "additional_info": "Your critical attack is augmented against marked targets."
+}

@@ -2,7 +2,7 @@
   "name": "Repeater",
   "type": "Pistol",
   "rarity": "Uncommon",
-  "damage": 14,
+  "damage": 14.5,
   "posture_damage": 3,
   "range": 12,
   "reqs": "65r LHT",
@@ -12,7 +12,7 @@
   "range_type": "Sweep",
   "swing_speed": 1.25,
   "scaling": {
-    "Light Weapon": 15
+    "Light Weapon": 8.5
   },
   "enchantable": true,
   "equip_motifs": true,

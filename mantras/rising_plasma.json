@@ -4,7 +4,7 @@
   "name": "Rising Plasma",
   "reqs": "50r BLD, 50r MTL",
   "type": "Normal",
-  "stars": 0,
+  "stars": 3,
   "prereqs": [],
   "vaulted": false,
   "category": "Combat",
@@ -17,6 +17,13 @@
   "related_talents": [
     "Hypoferritinemia",
     "Plasma Signal",
-    "Ultrafiltration"
-  ]
+    "Ultrafiltration",
+    "Stored Plasma",
+    "Retained Hemoglobin",
+    "Plasma Refresh"
+  ],
+  "scaling": {
+    "Bloodrend": 2.75,
+    "Ironsing": 2.75
+  }
 }

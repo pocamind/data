@@ -6,7 +6,6 @@
   "type": "Sword",
   "range": 8,
   "damage": 22.5,
-  "endlag": 0,
   "rarity": "Mythical",
   "prereqs": [],
   "scaling": {

@@ -1,0 +1,35 @@
+{
+  "name": "Champion's Helmet",
+  "equippable": true,
+  "type": "Head",
+  "rarity": "Unique",
+  "set": "Champion",
+  "variants": [
+    "Champion",
+    "Dark Knight",
+    "Oathkeeper",
+    "Paladin",
+    "Sentinel",
+    "Serpentine",
+    "Slayer"
+  ],
+  "talents": [],
+  "innates": {
+    "Health": {
+      "value": 5,
+      "percentage": false
+    },
+    "Posture": {
+      "value": 1,
+      "percentage": false
+    }
+  },
+  "pips": {
+    "Legendary": 2
+  },
+  "reqs": "240r TTL",
+  "voi": false,
+  "wiki": "Bought from Raudra, the Winged Lion for 10 War Spoils.",
+  "desc": "...",
+  "voi_only": false
+}

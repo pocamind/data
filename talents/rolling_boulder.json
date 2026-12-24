@@ -1,24 +1,18 @@
 {
-  "voi": false,
-  "desc": "Your Minimum Speed now scales with your Fortitude.",
-  "icon": "boots",
   "name": "Rolling Boulder",
-  "reqs": "25s FTD",
-  "stats": {},
+  "category": "Bastion",
   "rarity": "Rare",
-  "effects": {},
+  "reqs": "25s FTD",
   "prereqs": [
     "talent:moving_fortress"
   ],
-  "vaulted": false,
-  "category": "Bastion",
-  "implicit": false,
-  "voi_only": false,
-  "exclusive": [],
+  "additional_info": "The minimum movement speed you can move at after slowing effects scales on your Fortitude investment.",
+  "count_towards_talent_total": true,
+  "icon": "boots",
   "roll2able": false,
-  "internal_note": "",
-  "additional_info": "",
-  "immediate_grants": [],
-  "multiplicative_percents": {},
-  "count_towards_talent_total": true
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Minimum Speed now scales with your Fortitude.",
+  "voi_only": false,
+  "internal_note": "Nov 30 patch notes list Moving Fortress as prereq; wiki Talents page lists Braced Collapse."
 }

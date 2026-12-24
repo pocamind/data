@@ -1,7 +1,7 @@
 {
   "mats": {
-    "Cloth": 5,
-    "Fiber": 5
+    "Cloth": 3,
+    "Fiber": 1
   },
   "name": "Merchant Robes",
   "reqs": "()",

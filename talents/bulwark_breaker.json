@@ -4,7 +4,9 @@
   "rarity": "Weapon",
   "reqs": "()",
   "prereqs": [
-    "weapon:saint_jays_hammer"
+    "weapon:saint_jays_hammer",
+    "weapon:steel_maul",
+    "weapon:warmonger"
   ],
   "additional_info": "Increases the AoE and range of your Pressure Blast. The final hit of your Pressure Blast deals 3x the posture damage (from 12 to 36), increasing the total posture damage of the Mantra from 36 to 60.",
   "count_towards_talent_total": false,
@@ -12,6 +14,6 @@
   "roll2able": false,
   "vaulted": false,
   "voi": true,
-  "desc": "Increase the size of your Pressure Blast, with the last hit of it dealing increased posture damage.",
+  "desc": "Increase the size of your Pressure Blast, with the last hit of it dealing increased posture damage. Your Pressure Blast is also now unparryable.",
   "voi_only": false
 }

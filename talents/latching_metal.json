@@ -1,0 +1,16 @@
+{
+  "name": "Latching Metal",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:iron_requiem"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "ironsing",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "When you have no shots loaded in the chamber, your Basic Attacks inflict Metal Rods.",
+  "voi_only": false
+}

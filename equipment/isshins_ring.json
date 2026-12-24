@@ -6,7 +6,12 @@
   "set": null,
   "variants": [],
   "talents": [],
-  "innates": {},
+  "innates": {
+    "Damage": {
+      "value": 15,
+      "percentage": true
+    }
+  },
   "pips": {},
   "reqs": "90r TTL",
   "voi": false,

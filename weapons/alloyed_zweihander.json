@@ -10,8 +10,7 @@
     "Slash"
   ],
   "range_type": "Sweep",
-  "attack_duration": 0.9,
-  "endlag": 0.1,
+  "attack_duration": 0.8,
   "swing_speed": 0.83,
   "scaling": {
     "Heavy Weapon": 10
@@ -21,5 +20,8 @@
   "equip_motifs": true,
   "voi": false,
   "desc": "Popularised by the Canor Borderwatchers, the Zweihander is as fearsome as it is heavy.",
-  "voi_only": false
+  "voi_only": false,
+  "talents": [
+    "Devastating Recovery"
+  ]
 }

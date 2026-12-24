@@ -2,7 +2,7 @@
   "name": "Alloyed Dawnshot",
   "type": "Pistol",
   "rarity": "Rare",
-  "damage": 16,
+  "damage": 16.5,
   "posture_damage": 2.5,
   "range": 10.5,
   "reqs": "75r LHT",
@@ -12,7 +12,7 @@
   "range_type": "Sweep",
   "swing_speed": 1.17,
   "scaling": {
-    "Light Weapon": 12
+    "Light Weapon": 9
   },
   "chip_damage": 0.1,
   "penetration": 0.05,

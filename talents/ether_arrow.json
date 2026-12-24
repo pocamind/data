@@ -1,0 +1,16 @@
+{
+  "name": "Ether Arrow",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:guiding_star"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "sword",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Basic Attacks cost small amounts of Ether to initiate. At 0 Ether, your attack will deal 20% less damage.",
+  "voi_only": false
+}

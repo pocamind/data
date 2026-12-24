@@ -10,7 +10,6 @@
     "Slash"
   ],
   "attack_duration": 0.9,
-  "endlag": 0.15,
   "swing_speed": 0.85,
   "scaling": {
     "Heavy Weapon": 4,

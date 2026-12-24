@@ -1,0 +1,16 @@
+{
+  "name": "Ether Tuning",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:quartztone_pickaxe"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "greatsword",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Criticals require Ether to cast. Additionally, this weapon can be used to mine ores.",
+  "voi_only": false
+}

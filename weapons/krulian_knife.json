@@ -2,7 +2,7 @@
   "name": "Krulian Knife",
   "type": "Dagger",
   "rarity": "Legendary",
-  "damage": 12.5,
+  "damage": 13.5,
   "posture_damage": 4,
   "range": 6,
   "reqs": "75r LHT",
@@ -23,5 +23,6 @@
   "talents": [
     "Cruel Counter"
   ],
-  "voi_only": false
+  "voi_only": false,
+  "internal_note": "Cannot be equipped on Silentheart (Nov 9, 2026 patch); cannot extract motif."
 }

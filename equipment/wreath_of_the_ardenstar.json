@@ -1,0 +1,30 @@
+{
+  "name": "Wreath of the Ardenstar",
+  "equippable": true,
+  "type": "Head",
+  "rarity": "Hallowtide",
+  "set": null,
+  "variants": [
+    "Ignited",
+    "Incinerated",
+    "Ratchet",
+    "Tidy"
+  ],
+  "talents": [
+    "Revitalizing Pumpkin"
+  ],
+  "innates": {
+    "Health": {
+      "value": 12,
+      "percentage": false
+    }
+  },
+  "pips": {
+    "Rare": 1
+  },
+  "reqs": "()",
+  "voi": false,
+  "wiki": "Obtainable from The Harvestman, Goodie Bags, or any Blacksmith with the '26 Hallowtide Medal.",
+  "desc": "At Hallow's tide, with reaping blade - o, Ardenstar, we call thy name!",
+  "voi_only": false
+}

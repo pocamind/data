@@ -1,24 +1,16 @@
 {
-  "voi": false,
-  "desc": "Your slide no longer stops when getting parried.",
-  "icon": "boots",
   "name": "Konga's Frenzy",
-  "reqs": "()",
-  "stats": {},
+  "category": "Weapon",
   "rarity": "Weapon",
-  "effects": {},
+  "reqs": "()",
   "prereqs": [
     "weapon:karita_plating"
   ],
-  "vaulted": false,
-  "category": "Weapon",
-  "implicit": false,
-  "voi_only": false,
-  "exclusive": [],
+  "count_towards_talent_total": false,
+  "icon": "boots",
   "roll2able": false,
-  "internal_note": "",
-  "additional_info": "",
-  "immediate_grants": [],
-  "multiplicative_percents": {},
-  "count_towards_talent_total": false
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your slide no longer stops when getting parried.",
+  "voi_only": false
 }

@@ -1,0 +1,16 @@
+{
+  "name": "Ice Age",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:hailbreaker"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "frostdraw",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Critical evolves up to 3 stages, growing stronger with each usage and applying Frozen.",
+  "voi_only": false
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Champion's Chestplate",
+  "equippable": true,
+  "type": "Arms",
+  "rarity": "Unique",
+  "set": "Champion",
+  "variants": [
+    "Champion",
+    "Dark Knight",
+    "Oathkeeper",
+    "Paladin",
+    "Sentinel",
+    "Serpentine",
+    "Slayer"
+  ],
+  "talents": [],
+  "innates": {
+    "Health": {
+      "value": 10,
+      "percentage": false
+    },
+    "Posture": {
+      "value": 2,
+      "percentage": false
+    }
+  },
+  "pips": {
+    "Legendary": 3
+  },
+  "reqs": "240r TTL",
+  "voi": false,
+  "wiki": "Bought from Raudra, the Winged Lion for 25 War Spoils.",
+  "desc": "...",
+  "voi_only": false
+}

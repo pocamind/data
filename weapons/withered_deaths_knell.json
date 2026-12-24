@@ -22,5 +22,8 @@
   "equip_motifs": false,
   "voi": false,
   "desc": "A reminder that all songs must be consumed.",
-  "voi_only": false
+  "voi_only": false,
+  "talents": [
+    "Bloodstained"
+  ]
 }

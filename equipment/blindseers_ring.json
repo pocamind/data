@@ -10,6 +10,10 @@
     "Sanity": {
       "value": 10,
       "percentage": false
+    },
+    "Damage": {
+      "value": -15,
+      "percentage": true
     }
   },
   "pips": {

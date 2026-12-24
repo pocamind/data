@@ -1,0 +1,17 @@
+{
+  "name": "Volt Core",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:stormseye"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "thundercall",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "After 2 flourishes, your next flourish will fire off an explosive high-voltage elemental shot. Additionally, your Aerial Attack will now teleport you to a nearby opponent.",
+  "voi_only": false,
+  "additional_info": "Special flourish has a 10s cooldown."
+}

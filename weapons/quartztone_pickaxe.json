@@ -10,8 +10,7 @@
     "Slash"
   ],
   "range_type": "Sweep",
-  "attack_duration": 0.8,
-  "endlag": 0.1,
+  "attack_duration": 0.7,
   "swing_speed": 0.94,
   "scaling": {
     "Heavy Weapon": 7
@@ -21,5 +20,8 @@
   "equip_motifs": false,
   "voi": false,
   "desc": "A pickaxe fashioned from an exceptionally large node of quartz. The crystal has been painstakingly tuned to the frequency of a Mantra, conjuring its effects on use.",
-  "voi_only": false
+  "voi_only": false,
+  "talents": [
+    "Ether Tuning"
+  ]
 }

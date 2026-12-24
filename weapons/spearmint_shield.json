@@ -1,0 +1,17 @@
+{
+  "name": "Spearmint Shield",
+  "type": "Shield",
+  "rarity": "Legendary",
+  "damage": null,
+  "posture_damage": null,
+  "range": null,
+  "reqs": "50r FTD",
+  "posture_max": 7,
+  "enchantable": false,
+  "equip_motifs": false,
+  "voi": false,
+  "can_offhand": true,
+  "only_offhand": true,
+  "desc": "\"A waste of mints\" was Klaris' first response to looking upon this delicious shield when a few Diver recruits presented it alongside the Mint Piercer. The following day those same Divers were tasked with janitorial work outside the Castle Light gate.",
+  "voi_only": false
+}

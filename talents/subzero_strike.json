@@ -1,0 +1,17 @@
+{
+  "name": "Subzero Strike",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:kyrswynter"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "frostdraw",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "After landing 3 Basic Attacks, your Flourish will cause an icey explosion, dealing extra damage and exploding any Crystals.",
+  "voi_only": false,
+  "additional_info": "Deals 10 extra damage and procs Chill or detonates Crystals. Does not proc Dazing Finisher."
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Callow & Verdant",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:ysleys_pyre_keeper"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "flamecharm",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Basic attacks you land inflict a green flame onto opponents, slowing them down. Your second Basic Attack, and your Crouching/Sliding Critical scales off LHT.",
+  "voi_only": false,
+  "additional_info": "4 second cooldown on burn application. Dagger attacks have 5 LHT scaling instead of 5 HVY scaling."
+}

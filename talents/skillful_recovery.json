@@ -4,6 +4,7 @@
   "rarity": "Equipment",
   "reqs": "()",
   "prereqs": [
+    "equipment:raudras_pendant_earrings",
     "equipment:warriors_pendant_earrings"
   ],
   "count_towards_talent_total": false,

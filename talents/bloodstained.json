@@ -1,0 +1,17 @@
+{
+  "name": "Bloodstained",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:flareblood_kamas",
+    "weapon:withered_deaths_knell"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "bloodrend",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Critical Attack applies Blood Poison and restores a small amount of blood on successful hit.",
+  "voi_only": false
+}

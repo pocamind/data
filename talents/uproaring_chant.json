@@ -1,0 +1,17 @@
+{
+  "name": "Uproaring Chant",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:kyrsieger"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "greatsword",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Holding down your Critical charges the attack, increasing its damage and range. On hit, inflict ragdoll and charm.",
+  "voi_only": false,
+  "additional_info": "Applies Charmed for 5s."
+}

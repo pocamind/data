@@ -4,7 +4,7 @@
   "rarity": "Rare",
   "damage": 14,
   "posture_damage": 4,
-  "range": 8,
+  "range": 8.5,
   "reqs": "40r LHT",
   "damage_types": [
     "Slash"

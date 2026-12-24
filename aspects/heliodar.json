@@ -1,0 +1,50 @@
+{
+  "desc": "Inheritors of Rukh's Blood, the Heliodar were once Tiran, but in bonding with a phoenix earnt the respect of Rukh.",
+  "name": "Heliodar",
+  "innate": {
+    "Strength": 3,
+    "Fortitude": 3,
+    "Agility": 2,
+    "Intelligence": 2
+  },
+  "talent": [
+    "From The Ashes"
+  ],
+  "variants": {
+    "alphelion": {
+      "name": "Alphelion",
+      "colors": {
+        "eye": "#FFFFFF",
+        "hair": "#7C0000",
+        "skin": "#BF6233",
+        "tone": "#BF6233",
+        "sclera": "#FFAA7F",
+        "marking": "#FFDA6B"
+      }
+    },
+    "eclipse": {
+      "name": "Eclipse",
+      "colors": {
+        "eye": "#FFEE00",
+        "hair": "#000000",
+        "skin": "#BF8A64",
+        "tone": "#BF8A64",
+        "sclera": "#FFAA7F",
+        "marking": "#000000"
+      }
+    },
+    "scarlet_mark": {
+      "name": "Scarlet Mark",
+      "colors": {
+        "eye": "#FFFFFF",
+        "hair": "#7C0000",
+        "skin": "#BF6233",
+        "tone": "#BF6233",
+        "sclera": "#FFAA7F",
+        "marking": "#550000"
+      }
+    }
+  },
+  "is_pathfinder": false,
+  "internal_note": "Wiki lists no tone color, so tone equals skin. Alphelion is the variant the wiki infobox calls 'Default'."
+}

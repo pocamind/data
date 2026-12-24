@@ -1,0 +1,17 @@
+{
+  "name": "Wreathing Shade",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:crypt_blade"
+  ],
+  "additional_info": "Basic attacks drain 22.5 Ether from the target on hit and can proc non-Mantra specific Shadowcast Talents.",
+  "count_towards_talent_total": false,
+  "icon": "shadowcast",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Basic Attacks steal Ether on hit, and can inflict Shadowcast Talents.",
+  "voi_only": false
+}

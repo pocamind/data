@@ -1,0 +1,16 @@
+{
+  "name": "Conducting Impact",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:boltcrusher"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "thundercall",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your weapon will inflict your Thundercall elemental effect on basic attacks. Additionally, you can mine ores with the weapon itself.",
+  "voi_only": false
+}

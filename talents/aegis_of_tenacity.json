@@ -5,10 +5,8 @@
   "name": "Aegis of Tenacity",
   "reqs": "()",
   "rarity": "Weapon",
-  "prereqs": [
-    "weapon:tenacity"
-  ],
-  "vaulted": false,
+  "prereqs": [],
+  "vaulted": true,
   "category": "Weapon",
   "voi_only": false,
   "roll2able": false,

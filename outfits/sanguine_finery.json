@@ -11,7 +11,8 @@
   "reqs": "240r TTL, 45r BLD",
   "notes": 1000,
   "talents": [
-    "Focused Hematoma"
+    "Focused Hematoma",
+    "Crimson Fountain"
   ],
   "category": "Unique",
   "voi_only": false,

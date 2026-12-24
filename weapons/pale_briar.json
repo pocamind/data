@@ -10,8 +10,8 @@
     "Slash"
   ],
   "range_type": "Sweep",
-  "attack_duration": 1,
-  "endlag": 0.15,
+  "attack_duration": 0.9,
+  "endlag": 0.05,
   "swing_speed": 0.81,
   "scaling": {
     "Heavy Weapon": 8.5

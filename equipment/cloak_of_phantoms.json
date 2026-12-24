@@ -1,0 +1,24 @@
+{
+  "name": "Cloak of Phantoms",
+  "equippable": true,
+  "type": "Torso",
+  "rarity": "Hallowtide",
+  "set": "Phantom",
+  "variants": [
+    "Light",
+    "Sanguine"
+  ],
+  "talents": [],
+  "innates": {
+    "Health": {
+      "value": 1,
+      "percentage": false
+    }
+  },
+  "pips": {},
+  "reqs": "()",
+  "voi": false,
+  "wiki": "Obtainable through Goodie Bags or any Blacksmith with the '26 Hallowtide Medal.",
+  "desc": "It's over now, the music of the night!",
+  "voi_only": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Malleable",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:ignition_deepcrusher"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "ironsing",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your weapon can shift into a Club or Sword at will by changing your stance, applying Rods in Club form, and inheriting innate Bleed in Sword form.",
+  "voi_only": false
+}

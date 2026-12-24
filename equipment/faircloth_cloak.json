@@ -1,9 +1,9 @@
 {
-  "name": "Deepwoken Cloak",
+  "name": "Faircloth Cloak",
   "equippable": true,
   "type": "Arms",
   "rarity": "Legendary",
-  "set": "Deepwoken",
+  "set": "Faircloth",
   "variants": [
     "Black",
     "White"

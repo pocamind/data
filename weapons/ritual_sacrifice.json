@@ -4,7 +4,7 @@
   "rarity": "Named",
   "damage": 19,
   "posture_damage": 5,
-  "range": 9,
+  "range": 9.5,
   "reqs": "35r MED",
   "damage_types": [
     "Slash"
@@ -21,8 +21,8 @@
   "voi": false,
   "desc": "Is sacrifice not the most potent of all rituals?",
   "talents": [
-    "Sacrificial Boon",
     "Pierce Through"
   ],
-  "voi_only": false
+  "voi_only": false,
+  "internal_note": "Vaulted Named weapon (Nov 30, 2026): stats and talents reverted to Ritual Spear."
 }

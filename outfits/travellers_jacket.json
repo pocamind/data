@@ -16,7 +16,8 @@
   "category": "Starter",
   "durability": 1000,
   "resistances": {
-    "Physical Resistance": 10
+    "Physical Resistance": 5,
+    "Elemental Resistance": 5
   },
   "extra_percents": {
     "Ether Regen": 0,

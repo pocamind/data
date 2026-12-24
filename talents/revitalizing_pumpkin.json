@@ -1,0 +1,16 @@
+{
+  "name": "Revitalizing Pumpkin",
+  "category": "Equipment",
+  "rarity": "Equipment",
+  "reqs": "()",
+  "prereqs": [
+    "equipment:wreath_of_the_ardenstar"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "flamecharm",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Pumpkins from Pumpkin Pitch that hit your opponent heal you for 1% of your max health.",
+  "voi_only": false
+}

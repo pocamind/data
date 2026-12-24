@@ -1,30 +1,30 @@
 {
+  "name": "Familiar Arachnid's Cloak",
+  "category": "Unique",
   "desc": "A mysterious artifact indeed.",
+  "durability": 3500,
   "mats": {
     "Cloth": 5,
     "Fiber": 5,
-    "Spider": 3,
     "Wayward Gem": 1,
     "Dark Feather": 5,
-    "Grim Enchant Stone": 1
+    "Grim Enchant Stone": 1,
+    "Spider Egg": 3
   },
-  "name": "Familiar Arachnid's Cloak",
-  "reqs": "()",
   "notes": 5000,
-  "prereqs": [],
+  "reqs": "240r TTL",
+  "resistances": {
+    "Physical Resistance": 20,
+    "Elemental Resistance": 15,
+    "Shadow Resistance": 10
+  },
+  "extra_percents": {
+    "Ether Regen": 40,
+    "Extra Stealth": 0
+  },
   "talents": [
     "Arachnid Surge"
   ],
-  "category": "Unique",
-  "variants": [],
-  "voi_only": false,
-  "durability": 3500,
-  "resistances": {
-    "Shadow Resistance": 10,
-    "Physical Resistance": 20,
-    "Elemental Resistance": 15
-  },
-  "extra_percents": {
-    "Ether Regen": 40
-  }
+  "voi": false,
+  "voi_only": false
 }

@@ -3,7 +3,7 @@
   "category": "Gunslinger",
   "rarity": "Rare",
   "reqs": "25s LHT, 50r MED OR 50r HVY",
-  "additional_info": "5 second cooldown. Requires ammunition in your inventory to be used.",
+  "additional_info": "5 second cooldown, independent of offhand shot cooldown. Does not require you to have Bullets in your inventory.",
   "count_towards_talent_total": true,
   "icon": "bullet",
   "roll2able": false,

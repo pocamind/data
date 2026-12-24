@@ -13,16 +13,20 @@
   ],
   "range_type": "Sweep",
   "attack_duration": 0.6,
-  "swing_speed": 1,
+  "swing_speed": 1.05,
   "scaling": {
     "Medium Weapon": 3,
     "Ironsing": 4
   },
   "bleed_damage": 2.7,
-  "penetration": 0.1,
+  "penetration": 0.2,
   "enchantable": false,
   "equip_motifs": false,
   "voi": false,
   "desc": "...",
-  "voi_only": false
+  "voi_only": false,
+  "internal_note": "Became a Sword / Club hybrid in the Nov 16, 2026 patch (pending WeaponType enum support for Sword / Club).",
+  "talents": [
+    "Malleable"
+  ]
 }

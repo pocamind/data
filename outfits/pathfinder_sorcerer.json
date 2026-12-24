@@ -1,14 +1,14 @@
 {
   "mats": {
-    "Cloth": 5,
-    "Fiber": 5,
+    "Cloth": 3,
+    "Fiber": 1,
     "Iron": 1
   },
   "name": "Pathfinder Sorcerer",
-  "reqs": "5r INT",
+  "reqs": "()",
   "notes": 30,
   "talents": [
-    "Lowstride"
+    "Mantra Permanence"
   ],
   "category": "Starter",
   "durability": 1000,

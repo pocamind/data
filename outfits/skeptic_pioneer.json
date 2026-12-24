@@ -1,14 +1,14 @@
 {
   "mats": {
-    "Cloth": 5,
-    "Fiber": 5,
+    "Cloth": 3,
+    "Fiber": 1,
     "Crystal Lens": 1
   },
   "name": "Skeptic Pioneer",
   "reqs": "()",
   "notes": 25,
   "talents": [
-    "Apothecary"
+    "Ready or Not"
   ],
   "category": "Starter",
   "durability": 1200,

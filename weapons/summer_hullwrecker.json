@@ -6,7 +6,6 @@
   "type": "Greatcannon",
   "range": 8.5,
   "damage": 24.5,
-  "endlag": 0.1,
   "rarity": "Common",
   "scaling": {
     "Heavy Weapon": 8.2
@@ -24,5 +23,5 @@
   ],
   "equip_motifs": false,
   "posture_damage": 9,
-  "attack_duration": 0.9
+  "attack_duration": 0.8
 }

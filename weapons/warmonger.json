@@ -5,13 +5,12 @@
   "damage": 22,
   "posture_damage": 7,
   "range": 9,
-  "reqs": "60r HVY, 30r STR",
+  "reqs": "20r HVY, 10r STR",
   "damage_types": [
     "Blunt"
   ],
   "range_type": "Sweep",
-  "attack_duration": 0.9,
-  "endlag": 0.1,
+  "attack_duration": 0.8,
   "swing_speed": 0.8,
   "scaling": {
     "Heavy Weapon": 7
@@ -21,7 +20,8 @@
   "voi": false,
   "desc": "Warmonger hate. Warmonger destroy. Warmonger kill.",
   "talents": [
-    "Pugnacious"
+    "Bulwark Breaker"
   ],
-  "voi_only": false
+  "voi_only": false,
+  "internal_note": "Vaulted Named weapon (Nov 30, 2026): stats and talents reverted to Steel Maul."
 }

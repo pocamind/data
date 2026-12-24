@@ -1,0 +1,28 @@
+{
+  "name": "Thorned Blazer",
+  "equippable": true,
+  "type": "Arms",
+  "rarity": "Hallowtide",
+  "set": null,
+  "variants": [
+    "Ardfall",
+    "Rimefall",
+    "Nightsea",
+    "Dusk"
+  ],
+  "talents": [
+    "Cursed Thorns"
+  ],
+  "innates": {
+    "Health": {
+      "value": 5,
+      "percentage": false
+    }
+  },
+  "pips": {},
+  "reqs": "240r TTL",
+  "voi": false,
+  "wiki": "Obtainable from The Harvestman, Goodie Bags, or any Blacksmith with the Harvestman Hallowtide Medal.",
+  "desc": "The formal ensemble of Silas, a former Lightborn patriarch of the Ardenstar family of nobles. In life, Silas was envious of the true immortality of his Celestial forefathers. Seeing his humanity as an impurity, he sought to transcend his own limits by splitting his ancestries in twain. Through secretive methods, he successfully distilled true Ichor from his own veins - his first step towards true immortality...",
+  "voi_only": false
+}

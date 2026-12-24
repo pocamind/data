@@ -22,5 +22,8 @@
   ],
   "equip_motifs": false,
   "posture_damage": 5,
-  "attack_duration": 0.6
+  "attack_duration": 0.6,
+  "talents": [
+    "Razor Wind"
+  ]
 }

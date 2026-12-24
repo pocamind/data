@@ -1,0 +1,33 @@
+{
+  "name": "Infiltrator's Coat",
+  "equippable": true,
+  "type": "Arms",
+  "rarity": "Unique",
+  "set": null,
+  "variants": [
+    "Carmine",
+    "Dark",
+    "Light",
+    "Unassuming"
+  ],
+  "talents": [],
+  "innates": {
+    "Health": {
+      "value": 5,
+      "percentage": false
+    },
+    "Posture": {
+      "value": 1,
+      "percentage": false
+    }
+  },
+  "pips": {
+    "Rare": 2,
+    "Legendary": 1
+  },
+  "reqs": "240r TTL",
+  "voi": false,
+  "wiki": "Bought from Raudra, the Winged Lion for 25 War Spoils after completing 10 daily quests.",
+  "desc": "...",
+  "voi_only": false
+}

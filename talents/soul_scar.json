@@ -1,0 +1,16 @@
+{
+  "name": "Soul Scar",
+  "category": "Weapon",
+  "rarity": "Weapon",
+  "reqs": "()",
+  "prereqs": [
+    "weapon:soulthorn"
+  ],
+  "count_towards_talent_total": false,
+  "icon": "sword",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Your Basic Attacks inflict a soul mark onto your opponent. Your Critical requires a soul mark to be used. At 3 marks, enhance your Critical.",
+  "voi_only": false
+}

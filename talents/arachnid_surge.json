@@ -1,24 +1,17 @@
 {
-  "voi": false,
-  "desc": "Gives you a brief window of very powerful climbing, at the cost of wearing out your ankles.",
-  "icon": "boots",
   "name": "Arachnid Surge",
-  "reqs": "()",
-  "stats": {},
+  "category": "Outfit",
   "rarity": "Outfit",
-  "effects": {},
+  "reqs": "()",
   "prereqs": [
     "outfit:familiar_arachnids_cloak"
   ],
-  "vaulted": false,
-  "category": "Outfit",
-  "implicit": false,
-  "voi_only": false,
-  "exclusive": [],
-  "roll2able": false,
-  "internal_note": "",
   "additional_info": "Grants a Talent tool that massively increases climb height for a few seconds on use. Once this effect ends, you will be briefly unable to move.",
-  "immediate_grants": [],
-  "multiplicative_percents": {},
-  "count_towards_talent_total": false
+  "count_towards_talent_total": false,
+  "icon": "boots",
+  "roll2able": false,
+  "vaulted": false,
+  "voi": false,
+  "desc": "Gives you a brief window of very powerful climbing, at the cost of wearing out your ankles.",
+  "voi_only": false
 }

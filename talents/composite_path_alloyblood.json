@@ -17,7 +17,7 @@
   ],
   "roll2able": false,
   "internal_note": "",
-  "additional_info": "Your Metal Rod and Blood Poison buildup is replaced with Composite Alloy buildup. A certain threshold of Composite Alloy must be built up to cast Alloyblood Mantras.",
+  "additional_info": "Your Metal Rod and Blood Poison buildup is replaced with Composite Plasma buildup, which caps at 561. A certain threshold of Composite Plasma must be built up to cast Alloyblood Mantras.",
   "immediate_grants": [],
   "multiplicative_percents": {},
   "count_towards_talent_total": true

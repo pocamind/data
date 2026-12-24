@@ -17,7 +17,7 @@
   "exclusive": [],
   "roll2able": true,
   "internal_note": "",
-  "additional_info": "Your Alloyblood Mantras (Infused Slash, Rising Plasma and Spinning Serum) now apply Blood Poisoning and Metal Rods on hit.",
+  "additional_info": "Your Alloyblood Mantras (Infused Slash, Rising Plasma, and Spinning Serum) apply Blood Poisoning and 1 Metal Rod per hit instead of Composite Plasma.",
   "immediate_grants": [],
   "multiplicative_percents": {},
   "count_towards_talent_total": true
