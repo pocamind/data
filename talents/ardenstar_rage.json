@@ -6,7 +6,7 @@
   "prereqs": [
     "equipment:harvestmans_halo"
   ],
-  "additional_info": "Cooldown reduction stacks with Blessed Gems for 75% cooldown reduction. Cursed Burn is a unique Burn modifier that increases burn damage by 75% (1.75x) and turns the flames purple.",
+  "additional_info": "Cooldown reduction stacks with Blessed Gems for 75% cooldown reduction. Cursed Burn is a unique Burn modifier that increases burn damage by 75% (1.75x) and turns the flames purple. The self damage taken can be mitigated through healing sources like Curse of the No Life King.",
   "count_towards_talent_total": false,
   "icon": "flamecharm",
   "roll2able": false,

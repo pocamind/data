@@ -1,13 +1,11 @@
 {
   "voi": false,
-  "desc": "Apply blood then quickly ignite it.",
+  "desc": "Apply blood then quickly ignite it. Requires Exotherm Path: Sanguine Blaze to obtain.",
   "name": "Flashfusion",
-  "reqs": "()",
+  "reqs": "40r FLM, 40r BLD",
   "type": "Normal",
   "stars": 0,
-  "prereqs": [
-    "talent:exotherm_path_sanguine_blaze"
-  ],
+  "prereqs": [],
   "vaulted": false,
   "category": "Combat",
   "voi_only": false,
@@ -16,5 +14,6 @@
     "Flamecharm"
   ],
   "ether_cost": 60,
-  "internal_note": "PLACEHOLDERS/UNKNOWN: name"
+  "internal_note": "PLACEHOLDERS/UNKNOWN: name",
+  "miscellaneous": ""
 }

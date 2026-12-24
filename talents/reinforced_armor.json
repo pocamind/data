@@ -7,15 +7,15 @@
     "talent:braced_collapse",
     "talent:moving_fortress"
   ],
-  "additional_info": "Loses 0.8% PEN resistance per point below 90 Fortitude, capping at 10% PEN resistance at 65 Fortitude.",
+  "additional_info": "Loses 0.8% PEN resistance per point below 90 Fortitude, capping at 20% PEN resistance at 65 Fortitude. The reduced armor damage taken stacks multiplicatively with other sources of the same effect, such as Steadfast.",
   "count_towards_talent_total": true,
   "icon": "fist",
   "roll2able": true,
   "stats": {
-    "Pen Resistance": "max(30 - 0.8 * max(90 - FTD, 0), 10)"
+    "Pen Resistance": "max(40 - 0.8 * max(90 - FTD, 0), 20)"
   },
   "vaulted": false,
   "voi": false,
-  "desc": "Incoming PEN is reduced by 30%.",
+  "desc": "Incoming PEN is reduced by 40%. Additionally, reduce all armor drain by 15%.",
   "voi_only": false
 }

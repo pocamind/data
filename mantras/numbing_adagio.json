@@ -1,0 +1,30 @@
+{
+  "voi": false,
+  "desc": "Cover the ground in ice, chilling nearby enemies. Requires Blizzard Path: Snowdrifter to obtain.",
+  "icon": "frostdraw",
+  "name": "Numbing Adagio",
+  "reqs": "40r ICE, 40r WND",
+  "type": "Normal",
+  "wiki": "",
+  "stars": 0,
+  "stats": {},
+  "sparks": [],
+  "prereqs": [],
+  "scaling": {},
+  "vaulted": false,
+  "category": "Support",
+  "voi_only": false,
+  "modifiers": [],
+  "attributes": [
+    "Frostdraw",
+    "Galebreathe"
+  ],
+  "ether_cost": 70,
+  "internal_note": "",
+  "miscellaneous": "Has an upgraded variant at 5 snowflakes that applies Bottom Freeze, seemingly does no damage but is incredibly fast.",
+  "related_talents": [
+    "Blizzard Path: Snowdrifter"
+  ],
+  "shared_cooldowns": [],
+  "flat_level_5_cost": 0
+}

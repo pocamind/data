@@ -11,6 +11,6 @@
   "roll2able": false,
   "vaulted": false,
   "voi": false,
-  "desc": "Your slide no longer gets stopped when getting parried.",
+  "desc": "Your slide no longer stops when getting parried.",
   "voi_only": false
 }

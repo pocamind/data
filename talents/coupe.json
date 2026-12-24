@@ -1,0 +1,24 @@
+{
+  "voi": false,
+  "desc": "At max Snowflakes, your M1s build Haunted Gale stacks.",
+  "icon": "frostdraw",
+  "name": "Coupe",
+  "reqs": "40s ICE, 40s WND",
+  "stats": {},
+  "rarity": "Common",
+  "effects": {},
+  "prereqs": [
+    "talent:blizzard_path_snowdrifter"
+  ],
+  "vaulted": false,
+  "category": "Snowdrifter",
+  "implicit": false,
+  "voi_only": false,
+  "exclusive": [],
+  "roll2able": true,
+  "internal_note": "",
+  "additional_info": "",
+  "immediate_grants": [],
+  "multiplicative_percents": {},
+  "count_towards_talent_total": true
+}
