@@ -1,12 +1,12 @@
 {
   "voi": false,
-  "desc": "Seize your enemy and carry them skyward. Press F to kick them downward. Requires Blizzard Path: Snowdrifter to obtain.",
+  "desc": "Seize your enemy and carry them skyward. Press F to kick them down. Requires Blizzard Path: Snowdrifter to obtain.",
   "icon": "frostdraw",
   "name": "Rime Rising",
   "reqs": "40r ICE, 40r WND",
   "type": "Normal",
   "wiki": "",
-  "stars": 0,
+  "stars": 2,
   "stats": {},
   "sparks": [],
   "prereqs": [],
@@ -21,7 +21,7 @@
   ],
   "ether_cost": 60,
   "internal_note": "",
-  "miscellaneous": "The down-slam is parryable. Has an upgraded variant at 3 snowflakes that does a down-slam during block input to apply a weak freeze.",
+  "miscellaneous": "The down-slam is parryable. Has an upgraded variant at 3 snowflakes that does a down-slam during block input to apply a weak freeze. Procs Meteor Impact.",
   "related_talents": [
     "Blizzard Path: Snowdrifter"
   ],

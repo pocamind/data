@@ -4,7 +4,7 @@
   "name": "Infused Slash",
   "reqs": "50r BLD, 50r MTL",
   "type": "Normal",
-  "stars": 0,
+  "stars": 3,
   "prereqs": [],
   "vaulted": false,
   "category": "Combat",
@@ -15,6 +15,13 @@
   ],
   "ether_cost": 20,
   "related_talents": [
-    "Ultrafiltration"
-  ]
+    "Ultrafiltration",
+    "Stored Plasma",
+    "Retained Hemoglobin",
+    "Plasma Refresh"
+  ],
+  "scaling": {
+    "Bloodrend": 2.75,
+    "Ironsing": 2.75
+  }
 }

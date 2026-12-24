@@ -2,7 +2,7 @@
   "name": "The Rock",
   "type": "Exclusive",
   "rarity": "Exclusive",
-  "damage": 102,
+  "damage": 100,
   "posture_damage": 30,
   "range": 8,
   "reqs": "200r HVY",

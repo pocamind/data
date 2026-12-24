@@ -4,7 +4,7 @@
   "rarity": "Unknown",
   "damage": 18,
   "posture_damage": 5,
-  "range": 9,
+  "range": 9.5,
   "reqs": "()",
   "prereqs": [
     "mantra:spinning_serum"

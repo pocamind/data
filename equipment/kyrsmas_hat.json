@@ -2,7 +2,7 @@
   "name": "Kyrsmas Hat",
   "equippable": true,
   "type": "Head",
-  "rarity": "Hallowtide",
+  "rarity": "Unique",
   "set": null,
   "variants": [],
   "talents": [],
@@ -21,7 +21,7 @@
   },
   "reqs": "()",
   "voi": false,
-  "wiki": "This item is statistically unobtainable after the Kyrsmas event.",
+  "wiki": "Obtained from Kyrsmas Gifts and Eternal Gale loot pools during the Kyrsmas event.",
   "desc": "A cheerful cozy hat donned by the most festive Kyrsgarde.",
   "voi_only": false
 }

@@ -18,7 +18,7 @@
   "exclusive": [],
   "roll2able": true,
   "internal_note": "",
-  "additional_info": "Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the Haunted status is gained.",
+  "additional_info": "Procs whenever a Haunted Gale ghost is triggered and attacks your target, not when the Haunted status is gained.",
   "immediate_grants": [],
   "multiplicative_percents": {},
   "count_towards_talent_total": true

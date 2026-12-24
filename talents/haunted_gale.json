@@ -3,12 +3,13 @@
   "category": "Whisper",
   "rarity": "Common",
   "reqs": "135s TTL, 40s WND",
-  "additional_info": "On proc, gain the Haunted status effect, spawning ghosts (10 base damage, 5 Galebreathe scaling) that attack your opponent every time you land a Galebreathe Mantra. Having Gale Wisp active increases the duration of Haunted by 3 seconds. If you have Apparitions, landing a Galebreathe Mantra while having the Haunted Gale status effect will create an Apparition instead. Being parried removes 1 stack instead of resetting all stacks.",
+  "additional_info": "On proc, gain the Haunted status effect, spawning ghosts (10 base damage, 5 Galebreathe scaling) that attack your opponent every time you land a Galebreathe Mantra, with only one ghost per Mantra. Having Gale Wisp active increases the duration of Haunted by 3 seconds. If you have Apparitions, landing a Galebreathe Mantra while Haunted creates an Apparition instead. With Oath: Saintsworn and Ether Proselyte, non-Galebreathe Mantras can build stacks, though only Galebreathe Mantras summon ghosts. Getting parried removes 1 stack, and whiffing no longer resets stacks.",
   "count_towards_talent_total": true,
   "icon": "galebreathe",
   "roll2able": true,
   "vaulted": false,
   "voi": false,
-  "desc": "Landing 4 Galebreathe Mantras without whiffing calls for a Haunted Phantom. The Phantom will attack alongside you for the next 8s before dissipating.",
-  "voi_only": false
+  "desc": "Landing 5 Galebreathe mantras calls forth a Haunted Phantom. Getting your Galebreathe mantras parried removes a stack. The Phantom will attack alongside you when landing your next mantra for 8 seconds.",
+  "voi_only": false,
+  "internal_note": "Desc updated from live Deepwoken Wiki Talents/Categories V-Z on 2026-12-24 after the Dec 21 rework."
 }

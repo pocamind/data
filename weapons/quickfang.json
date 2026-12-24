@@ -4,7 +4,7 @@
   "rarity": "Common",
   "damage": 12,
   "posture_damage": 4,
-  "range": 8,
+  "range": 8.5,
   "reqs": "()",
   "damage_types": [
     "Slash"

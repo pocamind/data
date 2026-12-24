@@ -2,7 +2,7 @@
   "name": "Deepspindle",
   "type": "Rapier",
   "rarity": "Mythical",
-  "damage": 14,
+  "damage": 15,
   "posture_damage": 5,
   "range": 8,
   "reqs": "50r LHT, 75r SDW",
@@ -14,7 +14,7 @@
   "attack_duration": 0.5,
   "swing_speed": 1.09,
   "scaling": {
-    "Light Weapon": 4,
+    "Light Weapon": 5,
     "Shadowcast": 9
   },
   "penetration": 0.2,

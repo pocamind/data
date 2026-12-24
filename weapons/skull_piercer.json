@@ -4,7 +4,7 @@
   "name": "Skull Piercer",
   "reqs": "75r LHT",
   "type": "Rapier",
-  "range": 8.5,
+  "range": 9,
   "damage": 14,
   "rarity": "Legendary",
   "scaling": {

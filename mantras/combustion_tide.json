@@ -4,7 +4,7 @@
   "name": "Combustion Tide",
   "reqs": "40r FLM, 40r BLD",
   "type": "Normal",
-  "stars": 0,
+  "stars": 2,
   "prereqs": [],
   "vaulted": false,
   "category": "Combat",

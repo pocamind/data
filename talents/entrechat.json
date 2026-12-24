@@ -17,7 +17,7 @@
   "exclusive": [],
   "roll2able": true,
   "internal_note": "",
-  "additional_info": "At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.",
+  "additional_info": "At the cost of 1 Snowflake stack, you can dodge to feint Mantras, transforming your dodge roll into a dash that applies Suffocation for 2 seconds to targets you roll through. 8 second cooldown. Does not place your Mantra feint on cooldown. Can cancel Mantras that cannot normally be feinted, though they go on full cooldown.",
   "immediate_grants": [],
   "multiplicative_percents": {},
   "count_towards_talent_total": true

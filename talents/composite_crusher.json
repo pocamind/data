@@ -12,5 +12,6 @@
   "category": "Weapon",
   "voi_only": false,
   "roll2able": false,
-  "count_towards_talent_total": false
+  "count_towards_talent_total": false,
+  "additional_info": "Increases Alloyblood Axe base damage by 0.06 per Composite Plasma on your opponent, capping at 100 Composite Plasma for +6 base damage before damage stars."
 }

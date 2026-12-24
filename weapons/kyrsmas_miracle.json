@@ -1,0 +1,25 @@
+{
+  "name": "Kyrsmas Miracle",
+  "type": "Club",
+  "rarity": "Legendary",
+  "damage": 21,
+  "posture_damage": 7.5,
+  "range": 8,
+  "reqs": "60r MED",
+  "damage_types": [
+    "Slash"
+  ],
+  "range_type": "Sweep",
+  "attack_duration": 0.6,
+  "swing_speed": 0.96,
+  "scaling": {
+    "Medium Weapon": 6
+  },
+  "chip_damage": 0.05,
+  "penetration": 0.15,
+  "enchantable": true,
+  "equip_motifs": false,
+  "voi": false,
+  "desc": "It performs surprisingly well in the field despite being covered in wrapping...",
+  "voi_only": false
+}

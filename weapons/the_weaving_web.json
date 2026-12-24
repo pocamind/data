@@ -4,7 +4,7 @@
   "rarity": "Legendary",
   "damage": 20,
   "posture_damage": 7,
-  "range": 8.5,
+  "range": 9,
   "reqs": "60r MED, 40r CHA",
   "damage_types": [
     "Blunt"

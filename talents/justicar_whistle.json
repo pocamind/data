@@ -4,13 +4,13 @@
   "rarity": "Origin",
   "reqs": "()",
   "prereqs": [
-    "origin:castaway"
+    "origin:castaway | origin:deepbound | origin:lone_warrior"
   ],
   "count_towards_talent_total": false,
   "vaulted": false,
   "voi": false,
   "desc": "Request aid from a Justicar.",
-  "additional_info": "Upon using the provided Talent tool, a Justicar may respond to your call for aid, teleporting to your server to assist you with events and protect you in combat.",
+  "additional_info": "Upon using the provided Talent tool, a Justicar may respond to your call for aid, teleporting to your server to assist you with events and protect you in combat. Lone Warrior and Deepbound players can only use the whistle when under Power 16.",
   "icon": "handshake",
   "roll2able": false,
   "voi_only": false

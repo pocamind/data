@@ -3,7 +3,7 @@
   "category": "Limitbreaker",
   "rarity": "Common",
   "reqs": "35s WLL",
-  "additional_info": "Lasts 30 seconds with a 90 second cooldown.",
+  "additional_info": "Lasts 30 seconds with a 90 second cooldown, despite what the description states.",
   "count_towards_talent_total": true,
   "icon": "fist",
   "roll2able": true,
@@ -12,6 +12,6 @@
   },
   "vaulted": false,
   "voi": false,
-  "desc": "When below 15% health your mantras require no ether to cast for 11 seconds.",
+  "desc": "When below 15% health your mantras require no ether to cast for 11 seconds. [60s CD]",
   "voi_only": false
 }

@@ -4,7 +4,7 @@
   "rarity": "Legendary",
   "damage": 16.5,
   "posture_damage": 5,
-  "range": 8,
+  "range": 8.5,
   "reqs": "75r LHT",
   "damage_types": [
     "Slash"

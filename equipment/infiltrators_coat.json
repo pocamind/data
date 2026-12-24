@@ -1,13 +1,14 @@
 {
-  "name": "Hunter's Coat",
+  "name": "Infiltrator's Coat",
   "equippable": true,
   "type": "Arms",
   "rarity": "Unique",
-  "set": "Hunter",
+  "set": null,
   "variants": [
+    "Carmine",
     "Dark",
-    "Hunter's Own",
-    "Light"
+    "Light",
+    "Unassuming"
   ],
   "talents": [],
   "innates": {

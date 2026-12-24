@@ -17,7 +17,7 @@
   "exclusive": [],
   "roll2able": true,
   "internal_note": "",
-  "additional_info": "",
+  "additional_info": "When your opponent gains Composite Plasma at 85 or more, they are highlighted grey and their Composite Plasma amount increases by 10% before the attack's buildup is applied.",
   "immediate_grants": [],
   "multiplicative_percents": {},
   "count_towards_talent_total": true
