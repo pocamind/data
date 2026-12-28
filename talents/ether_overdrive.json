@@ -4,9 +4,7 @@
   "icon": "orb",
   "name": "Ether Overdrive",
   "reqs": "90s INT",
-  "stats": {
-    "Pen": 5
-  },
+  "stats": {},
   "rarity": "Advanced",
   "vaulted": false,
   "category": "Songmaster",
